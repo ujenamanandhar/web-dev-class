@@ -1,0 +1,16 @@
+.container {
+  width: 400px;
+  height: 400px;
+  background: rgb(211,240,205);
+  position: relative;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  background: rgb(249, 205, 227);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
